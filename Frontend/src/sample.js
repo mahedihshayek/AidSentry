@@ -1,0 +1,2 @@
+export const SAMPLE =
+  'URGENT!! Flood victims have lost everything. Donate NOW via http://relief-flood-help.top/give - only 2 hours left! Send your card number and OTP to confirm. Share with 10 people!'
