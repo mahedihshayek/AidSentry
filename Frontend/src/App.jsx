@@ -1,16 +1,20 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Header from './components/Header'
 import MessageInput from './components/MessageInput'
 import ResultCard from './components/ResultCard'
 import HowItWorks from './components/HowItWorks'
 import Disclaimer from './components/Disclaimer'
-import { checkMessage } from './api'
+import { checkMessage, wakeServer } from './api'
 
 export default function App() {
   const [text, setText] = useState('')
   const [result, setResult] = useState(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+
+  useEffect(() => {
+    wakeServer()
+  }, [])
 
   async function handleCheck() {
     if (!text.trim() || loading) return
