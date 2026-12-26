@@ -6,8 +6,10 @@ AidSentry is a web app that gives a quick *risk check* for crisis-related messag
 
 Built solo for **ForgeHacks December 2026**.
 
-- 🔗 **Live demo:** YOUR_LIVE_URL_HERE
-- 🎥 **Demo video:** YOUR_VIDEO_URL_HERE
+- 🔗 **Live demo:** https://aidsentry.vercel.app/
+- 🎥 **Demo video:** https://youtu.be/HTEFCeqNQIw
+
+> ⏳ The backend runs on a free host that sleeps when idle. **The first check may take up to a minute** while it wakes up.
 
 > ⚠️ **Disclaimer:** AidSentry is a risk check, not a verdict. It can be wrong. It is not legal, medical or financial advice. Always confirm with official sources before donating.
 
@@ -97,7 +99,7 @@ A missing database match is **not** treated as evidence of safety, which is why 
 ## Privacy
 
 - AidSentry does **not** store the messages you check, and message text is not written to server logs.
-- Your message **is sent to the Google Gemini API** for analysis. Free-tier API content may be used by the provider to improve its products, so **do not paste private information** such as passwords, OTPs, card numbers or ID numbers. The app shows this warning above the input.
+- Your message **is sent to the Google Gemini API** for analysis. Depending on the API tier and the provider's terms, content sent to the API may be used to improve the provider's products, so **do not paste private information** such as passwords, OTPs, card numbers or ID numbers. The app shows this warning above the input.
 
 ## Limitations (please read)
 
@@ -122,7 +124,7 @@ Request:
 ```json
 { "message": "text to check (1 to 2000 characters)" }
 ```
-Response:
+Response (example values):
 ```json
 {
   "score": 94,
@@ -230,7 +232,3 @@ ForgeHacks requires projects to be mainly built during the event. Disclosure: th
 ## Acknowledgements
 
 Built with React, Vite, Tailwind CSS, Express, MongoDB Atlas, zod and the Google Gemini API. Thanks to the ForgeHacks organizers.
-
-## License
-
-Add a license here if you want one (for example MIT). Without a license, default copyright applies.
