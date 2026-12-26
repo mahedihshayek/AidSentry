@@ -12,7 +12,7 @@ app.set('trust proxy', 1)
 
 const allowedOrigins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173')
   .split(',')
-  .map((s) => s.trim())
+  .map((s) => s.trim().replace(/\/+$/, ''))
   .filter(Boolean)
 
 app.use(cors({ origin: allowedOrigins }))
